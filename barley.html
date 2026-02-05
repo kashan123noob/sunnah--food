@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barley - Sunnah Foods</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container navbar">
+            <div class="logo"><a href="index.html"><span>☪</span> 9 Sunnah Foods</a></div>
+            <ul class="nav-links">
+                <li><a href="grapes.html">&larr; Previous</a></li>
+                <li><a href="index.html">Home</a></li>
+                <!-- Loop back to Honey or End -->
+                <li><a href="honey.html">Start Over &rarr;</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Moved inputs to top for CSS sibling selection -->
+        <input type="radio" id="view1" name="view" checked>
+        <input type="radio" id="view2" name="view">
+
+        <h1 class="section-title" style="margin-top: 2rem;">Barley (Talbinah)</h1>
+
+        <div class="view-toggle">
+            <div class="view-options">
+                <label for="view1">Grain View</label>
+                <label for="view2">Field View</label>
+            </div>
+        </div>
+
+        <div class="food-display">
+            <img src="images/barley_grain.jpg" class="food-img img-view1" alt="Barley Grains">
+            <img src="images/barley_field.jpg" class="food-img img-view2" alt="Barley Field">
+        </div>
+
+        <section class="islamic-box">
+            <p>"Talbinah (a barley dish) soothes the heart of the sick person, and it takes away some of the grief."</p>
+            <span class="islamic-ref">Reference: Sahih al-Bukhari 5689</span>
+        </section>
+
+        <section>
+            <h2 class="section-title">6 Scientifically Proven Benefits</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fas fa-bread-slice"></i></div>
+                    <h3>Digestive Health</h3>
+                    <p>High fiber content helps prevent constipation and maintain a healthy gut.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Lower Cholesterol</h3>
+                    <p>Beta-glucans in barley reduce LDL "bad" cholesterol.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fas fa-pizza-slice"></i></div>
+                    <h3>Controls Hunger</h3>
+                    <p>Reduces hunger and promotes feelings of fullness, aiding weight loss.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fas fa-notes-medical"></i></div>
+                    <h3>Blood Sugar</h3>
+                    <p>Improves insulin sensitivity and lowers blood sugar levels.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Protects against Cancer</h3>
+                    <p>Fiber and other compounds may reduce risk of colon cancer.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fas fa-bone"></i></div>
+                    <h3>Bone Health</h3>
+                    <p>Contains phosphorus, calcium, copper, magnesium and zinc.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Nutritional Value (Per 100g)</h2>
+            <table class="nutri-table">
+                <thead>
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>Amount</th>
+                        <th>Daily Value %</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Calories</td>
+                        <td>354 kcal</td>
+                        <td>17%</td>
+                    </tr>
+                    <tr>
+                        <td>Fiber</td>
+                        <td>17.3g</td>
+                        <td>69%</td>
+                    </tr>
+                    <tr>
+                        <td>Protein</td>
+                        <td>12.5g</td>
+                        <td>25%</td>
+                    </tr>
+                    <tr>
+                        <td>Iron</td>
+                        <td>3.6mg</td>
+                        <td>20%</td>
+                    </tr>
+                    <tr>
+                        <td>Magnesium</td>
+                        <td>133mg</td>
+                        <td>33%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Page Created by: <strong>Kashan Farooqui</strong></p>
+            <p>Class: 8th | Roll No: 9</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

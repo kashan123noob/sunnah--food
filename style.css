@@ -1,0 +1,435 @@
+/* Global Variables */
+:root {
+    --primary-green: #1B5E20;
+    /* Deep Islamic Green */
+    --secondary-green: #4CAF50;
+    /* Lighter Green for accents */
+    --accent-gold: #FFD700;
+    /* Gold */
+    --dark-gold: #B8860B;
+    /* Darker Gold for text */
+    --bg-cream: #F9F9F7;
+    --text-dark: #2C3E50;
+    --text-light: #FFFFFF;
+    --card-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --hover-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    --transition-speed: 0.3s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- Layout --- */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Navigation --- */
+header {
+    background-color: var(--primary-green);
+    color: var(--text-light);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--accent-gold);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: var(--text-light);
+    font-weight: 500;
+    transition: color var(--transition-speed);
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover {
+    color: var(--accent-gold);
+    border-bottom-color: var(--accent-gold);
+}
+
+/* --- Hero Section --- */
+.hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    background: linear-gradient(135deg, rgba(27, 94, 32, 0.9), rgba(46, 125, 50, 0.8)), url('https://images.unsplash.com/photo-1564750975697-76378a599dc2?q=80&w=2670&auto=format&fit=crop');
+    /* Placeholder bg */
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    border-radius: 0 0 50% 50% / 10px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: var(--accent-gold);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* --- Section Styling --- */
+section {
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    color: var(--primary-green);
+    margin-bottom: 2rem;
+    position: relative;
+    display: inline-block;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--accent-gold);
+    margin: 10px auto 0;
+}
+
+/* --- Grid System --- */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* --- Cards --- */
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+    border-top: 5px solid var(--primary-green);
+    opacity: 0;
+    /* Animation start state */
+    animation: fadeUp 0.6s ease-out forwards;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--hover-shadow);
+    border-top-color: var(--accent-gold);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.card-title {
+    font-size: 1.5rem;
+    color: var(--primary-green);
+    margin-bottom: 0.5rem;
+}
+
+.card a.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 8px 20px;
+    background-color: var(--primary-green);
+    color: var(--text-light);
+    border-radius: 20px;
+    transition: background 0.3s;
+}
+
+.card a.btn:hover {
+    background-color: var(--dark-gold);
+}
+
+/* --- Islamic Context Box --- */
+.islamic-box {
+    background-color: #f0f7f4;
+    border-left: 5px solid var(--accent-gold);
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 800px;
+    border-radius: 8px;
+    font-style: italic;
+    position: relative;
+}
+
+.islamic-box::before {
+    content: '"';
+    font-size: 4rem;
+    color: var(--primary-green);
+    opacity: 0.2;
+    position: absolute;
+    top: -10px;
+    left: 10px;
+}
+
+.islamic-ref {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: var(--primary-green);
+    text-align: right;
+    font-style: normal;
+}
+
+/* --- Benefit Cards (Colorful) --- */
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.benefit-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.benefit-card:hover {
+    transform: scale(1.02);
+}
+
+/* Colors for Benefit Cards */
+.benefit-card:nth-child(1) {
+    border-bottom: 4px solid #e74c3c;
+}
+
+.benefit-card:nth-child(2) {
+    border-bottom: 4px solid #3498db;
+}
+
+.benefit-card:nth-child(3) {
+    border-bottom: 4px solid #9b59b6;
+}
+
+.benefit-card:nth-child(4) {
+    border-bottom: 4px solid #f1c40f;
+}
+
+.benefit-card:nth-child(5) {
+    border-bottom: 4px solid #e67e22;
+}
+
+.benefit-card:nth-child(6) {
+    border-bottom: 4px solid #1abc9c;
+}
+
+.benefit-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    background-color: var(--bg-cream);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-green);
+}
+
+/* --- Nutrition Table --- */
+.nutri-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    box-shadow: var(--card-shadow);
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.nutri-table th,
+.nutri-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.nutri-table th {
+    background-color: var(--primary-green);
+    color: white;
+}
+
+.nutri-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* --- Interactive View Toggle (Pure CSS) --- */
+.view-toggle {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.view-options {
+    display: inline-flex;
+    background: #ddd;
+    border-radius: 30px;
+    padding: 5px;
+    gap: 5px;
+}
+
+/* Hide the actual inputs (which will be at the top of main) */
+input[name="view"] {
+    display: none;
+}
+
+.view-options label {
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #666;
+    transition: 0.3s;
+}
+
+/* Active State for Labels using Sibling Selector */
+#view1:checked~.view-toggle label[for="view1"],
+#view2:checked~.view-toggle label[for="view2"] {
+    background-color: var(--primary-green);
+    color: white;
+}
+
+/* The logic to switch images */
+.food-display {
+    position: relative;
+    max-width: 600px;
+    height: 400px;
+    margin: 0 auto 2rem;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--hover-shadow);
+}
+
+.food-img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+/* Image switching using sibling selector */
+#view1:checked~.food-display .img-view1 {
+    opacity: 1;
+}
+
+#view2:checked~.food-display .img-view2 {
+    opacity: 1;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--primary-green);
+    color: white;
+    padding: 2rem 0;
+    margin-top: 4rem;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.student-info {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    border: 1px solid var(--accent-gold);
+}
+
+.student-info h3 {
+    color: var(--accent-gold);
+    margin-bottom: 0.5rem;
+}
+
+/* --- Animations --- */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Javascript Animation Classes */
+.hidden-el {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
